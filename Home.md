@@ -12,3 +12,8 @@ The goal is to provide a small library to experiment rumor source inference algo
 **0.3** Pedro Pinto's algorithm implemented
 
 **0.4** First heuristic real world -> graph
+
+# References
+* Devavrat Shah and Tauhid Zaman. Detecting sources of computer viruses in networks: Theory and experiment. *SIGMETRICS Perform. Eval. Rev.*, 38(1):203–214, June 2010.
+
+* Pedro C. Pinto, Patrick Thiran, and Martin Vetterli. Locating the source of diffusion in large-scale networks. *CoRR*, abs/1208.2534, 2012.
