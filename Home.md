@@ -6,6 +6,9 @@ The goal is to provide a small library to experiment rumor source inference algo
 # Roadmap
 
 **0.1** SI model and simple algorithm of rumor centrality computation for regular trees
+
 **0.2** Extend Shah and Zaman's algorithm to general graphs
+
 **0.3** Pedro Pinto's algorithm implemented
+
 **0.4** First heuristic real world -> graph
